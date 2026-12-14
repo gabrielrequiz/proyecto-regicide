@@ -1,0 +1,6 @@
+Proyecto: Regicide (Implementacion en Consola - C++)
+Sistema Operativo: Linux 6.6.118-android15-8-34442516-user-abA366EXXSDDZK4-4k aarch64
+Compilador C++: clang version 21.1.8
+Estandar del Lenguaje: ISO C++17 (-std=c++17)
+Interprete de Scripts: GNU bash, version 5.3.20(1)-release (aarch64-unknown-linux-android)
+Dependencias Externas: Ninguna (solo Biblioteca Estandar de C++)
