@@ -121,7 +121,7 @@ Aunque el juego cumple con todas las reglas del modo solitario y es completament
 
 ## 6. Bibliografía y Referencias
 
-* **Badger from Mars.** (2020). *Regicide — Reglamento Oficial (Modo Solitario y Cooperativo)*. Disponible en: [https://www.badgerfrommars.com/regicide](https://www.badgerfrommars.com/regicide) (Consultado para la jerarquía del castillo, valores de cartas, poderes por palo e inmunidades).
+* **Badger from Mars.** (2020). *Regicide — Reglamento Oficial (Modo Solitario y Cooperativo)*. (Consultado para la jerarquía del castillo, valores de cartas, poderes por palo e inmunidades).
 * **cppreference.com.** *C++ Standard Library Reference (`<vector>`, `<set>`, `<algorithm>`, `<iostream>`)*. Disponible en: [https://en.cppreference.com/w/cpp](https://en.cppreference.com/w/cpp) (Referencia técnica utilizada para el manejo de contenedores dinámicos, ordenamiento y flujos de entrada/salida).
 * **LearnCpp.com.** *C++ Tutorials — Input validation with `std::cin` and ANSI terminal formatting*. Disponible en: [https://www.learncpp.com](https://www.learncpp.com) (Consultado para el manejo de errores de entrada en consola con `cin.clear()` y `cin.ignore()`).
 * **Deitel, P., & Deitel, H.** (2014). *Cómo programar en C++* (9.ª ed.). Pearson Educación. (Referencia de estudio para estructuras de datos, paso de parámetros por referencia constante y diseño modular en C++).
