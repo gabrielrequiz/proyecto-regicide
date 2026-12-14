@@ -126,4 +126,3 @@ Aunque el juego cumple con todas las reglas del modo solitario y es completament
 * **LearnCpp.com.** *C++ Tutorials — Input validation with `std::cin` and ANSI terminal formatting*. Disponible en: [https://www.learncpp.com](https://www.learncpp.com) (Consultado para el manejo de errores de entrada en consola con `cin.clear()` y `cin.ignore()`).
 * **Deitel, P., & Deitel, H.** (2014). *Cómo programar en C++* (9.ª ed.). Pearson Educación. (Referencia de estudio para estructuras de datos, paso de parámetros por referencia constante y diseño modular en C++).
 * **Joyanes Aguilar, L.** (2008). *Fundamentos de programación: Algoritmos, estructura de datos y objetos* (4.ª ed.). McGraw-Hill. (Consultado para el diseño de máquinas de estados y validación de entradas).
-* **Material de la cátedra CI-2125 (Computación I).** Universidad Simón Bolívar. Guías de laboratorio sobre compilación con `g++`, automatización mediante scripts en Bash y control de versiones con Git.
